@@ -4,7 +4,7 @@ Almost 3 years of experience developing production firmware for industrial, agri
 
 Experience across system architecture, low-power design, real-time control (including PID), hardware integration, and edge-to-cloud IoT systems, including satellite-connected (NTN) and VHF radio devices.
 
-Strong interest in safety-oriented firmware: failsafes, watchdog supervision, MISRA C:2012 static analysis, and test automation with simulation and CI, with safety measures traced to ISO 14118 and IEC 60204-1.
+Strong interest in safety-oriented firmware: failsafes, watchdog supervision, MISRA C:2012 static analysis, and test automation with simulation and CI, with safety measures referencing ISO 14118 and IEC 60204-1.
 
 B.Eng. in Control and Automation from INATEL, with a technical background in Mechatronics from SENAI.
 
